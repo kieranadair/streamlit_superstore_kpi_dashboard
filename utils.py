@@ -180,7 +180,6 @@ def display_line_chart(monthly_sales):
         .properties(height=200)
         .configure_axis(grid=False)
         .configure_view(stroke=None)
-        .interactive()
     )
 
     return chart
